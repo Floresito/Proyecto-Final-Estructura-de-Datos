@@ -321,11 +321,11 @@ Ingrese una opción (1-8):
 
 ---
 
-## Autor
+## Autores
 
-**Proyecto Final - Estructura de Datos**  
-Instituto ICAM  
-Fecha: 2024-2025
+- Diego Flores López
+- Esmeralda Gabriela Mendieta Gonzalez
+- Rodrigo Zacatenco Olive
 
 ---
 
